@@ -6,7 +6,7 @@ asyncssh==2.24.1
 python-multipart==0.0.34
 boto3==1.35.99
 langchain-core==1.6.10
-langchain-openai==1.7.2
+langchain-openai==1.8.5
 websockets==14.1
 
 # Tests
