@@ -1,8 +1,8 @@
 fastapi==0.115.6
-uvicorn[standard]==0.34.0
-pydantic-settings==2.7.1
+uvicorn[standard]==0.54.0
+pydantic-settings==2.16.3
 httpx==0.28.1
-asyncssh==2.24.1
+asyncssh==2.24.2
 python-multipart==0.0.34
 boto3==1.35.99
 langchain-core==1.6.10
@@ -10,5 +10,5 @@ langchain-openai==1.7.2
 websockets==14.1
 
 # Tests
-pytest==8.3.4
-pytest-asyncio==0.25.2
+pytest==9.0.3
+pytest-asyncio==1.5.0
